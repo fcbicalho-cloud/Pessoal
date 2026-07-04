@@ -1,0 +1,257 @@
+{
+  "meta": {
+    "athlete": "Filipe Bicalho",
+    "age": 34,
+    "email": "fcbicalho@gmail.com",
+    "city": "Brasília",
+    "plan_version": "v5",
+    "elaborated": "2026-04-30",
+    "revised": "2026-07-03",
+    "plan_start": "2026-05-04",
+    "race_date": "2026-10-31",
+    "race_day": "Saturday",
+    "race_distance_km": 10,
+    "total_weeks": 26,
+    "runs_per_week": 3,
+    "run_days": "Terça, Quinta, Domingo",
+    "strength_days_per_week": 2,
+    "strength_days": "Segunda, Sexta",
+    "changelog_v5": [
+      "Prova movida de 30/10 (sex) para 31/10 (sáb).",
+      "Semanas 13-25 reduzidas de 4 para 3 corridas/semana (prevenção de lesão).",
+      "Adicionado programa de força em casa com elástico, 2x/semana.",
+      "Ritmos de easy atualizados para 7:15-7:45/km (evolução comprovada nos dados de mai-jun).",
+      "Semanas 1-9 mantidas como histórico."
+    ]
+  },
+  "goals": {
+    "meta_a": "Completar 10 km sem caminhar (qualquer ritmo)",
+    "meta_b": "Sub-1h00 (ritmo médio 6:00/km)",
+    "meta_c": "Sub-55min (ritmo médio 5:30/km)"
+  },
+  "physiology": {
+    "vo2max": 42.43,
+    "fc_max": 187,
+    "anaerobic_threshold_bpm": 170,
+    "anaerobic_threshold_pace": "6:27/km",
+    "anaerobic_threshold_speed_kmh": 9.3,
+    "max_speed_kmh": 11.7,
+    "max_speed_pace": "5:08/km",
+    "test_date": "2026-05-03"
+  },
+  "hr_zones": {
+    "Z1": { "name": "Regenerativa", "min": 0, "max": 144, "pace": "livre", "use": "Recuperação, pós-tiros" },
+    "Z2": { "name": "Easy / Base", "min": 145, "max": 165, "pace": "7:15-7:45/km", "use": "Maioria dos easies, primeira parte do longão" },
+    "Z3": { "name": "Moderado", "min": 165, "max": 170, "pace": "6:45-7:00/km", "use": "Final do longão, progressões" },
+    "Z4": { "name": "Tempo (Limiar)", "min": 170, "max": 180, "pace": "6:20-6:40/km", "use": "Tempo, tiros longos (1km+)" },
+    "Z5": { "name": "VO₂máx", "min": 180, "max": 187, "pace": "5:30-5:50/km", "use": "Tiros 400m-1km, fartlek forte" }
+  },
+  "wearable": "Samsung Galaxy Fit 3",
+  "strength_program": {
+    "objetivo": "Prevenção de lesão (canelas, joelhos, quadril) e economia de corrida. Feito em casa com faixa elástica (mini-band e/ou faixa longa) + peso corporal. 20-25 min por sessão.",
+    "frequencia": "2x por semana — Segunda (Treino A) e Sexta (Treino B). Nunca no mesmo dia do treino de qualidade (quinta).",
+    "aquecimento": "5 min: 20 polichinelos, 10 rotações de quadril cada lado, 10 agachamentos livres, 10 elevações de panturrilha.",
+    "treino_A_forca_core": [
+      "Agachamento com elástico (faixa acima dos joelhos, joelhos p/ fora): 3x12",
+      "Afundo/passada alternada: 3x10 cada perna",
+      "Ponte de glúteo com elástico acima dos joelhos: 3x15 (segure 1s em cima)",
+      "Elevação de panturrilha (2 pernas): 3x20 — chave p/ canela/panturrilha",
+      "Prancha frontal: 3x 30-45s",
+      "Dead bug (core): 3x10 cada lado"
+    ],
+    "treino_B_quadril_estabilidade": [
+      "Caminhada lateral com mini-band (monster walk): 3x12 passos cada direção",
+      "Clamshell com elástico (deitado de lado): 3x15 cada",
+      "Abdução de quadril em pé com elástico: 3x15 cada perna",
+      "Elevação de panturrilha unilateral: 3x12 cada (equilíbrio numa perna)",
+      "Prancha lateral: 3x 20-30s cada lado",
+      "Bird-dog: 3x10 cada lado"
+    ],
+    "progressao": "A cada 2-3 semanas, aumente 1-2 repetições ou use um elástico de maior resistência. Nunca faça força pesada de pernas na véspera da prova.",
+    "taper": "Nas semanas 24-26, reduza para só mobilidade + core leve (sem carga), para chegar descansado."
+  },
+  "weeks": [
+    { "week": 1, "phase": "Base", "phase_num": 1, "title": "Adaptação", "total_km": 13, "focus": "Consistência.", "date_start": "2026-05-04", "date_end": "2026-05-10", "strength": "—",
+      "sessions": [
+        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Trote contínuo confortável", "km": 4, "pace_target": "7:30-8:00/km", "hr_target": "145-165", "date": "2026-05-05" },
+        { "day": "Thursday", "type": "Fartlek", "hr_zone": "Z2-Z4", "detail": "1 km Z2 + 6×(1min Z4/2min Z2) + 1 km Z2", "km": 4, "pace_target": "picos 6:20-6:30/km", "hr_target": "145-165 / picos 170-180", "date": "2026-05-07" },
+        { "day": "Sunday", "type": "Long", "hr_zone": "Z2", "detail": "Corrida leve e contínua", "km": 5, "pace_target": "7:30-8:00/km", "hr_target": "145-165", "date": "2026-05-10" }
+      ]
+    },
+    { "week": 2, "phase": "Base", "phase_num": 1, "title": "Aumento de volume", "total_km": 15, "focus": "Introdução ao ritmo de tempo.", "date_start": "2026-05-11", "date_end": "2026-05-17", "strength": "—",
+      "sessions": [
+        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Trote contínuo", "km": 4, "pace_target": "7:30-8:00/km", "hr_target": "145-165", "date": "2026-05-12" },
+        { "day": "Thursday", "type": "Tempo", "hr_zone": "Z4", "detail": "1 km Z2 + 3×5min Z4 c/90s cam + 1 km Z2", "km": 5, "pace_target": "6:30-6:50/km", "hr_target": "170-180", "date": "2026-05-14" },
+        { "day": "Sunday", "type": "Long", "hr_zone": "Z2", "detail": "Ritmo conversacional", "km": 6, "pace_target": "7:30-8:00/km", "hr_target": "145-165", "date": "2026-05-17" }
+      ]
+    },
+    { "week": 3, "phase": "Base", "phase_num": 1, "title": "Construindo base", "total_km": 17, "focus": "Resistência muscular.", "date_start": "2026-05-18", "date_end": "2026-05-24", "strength": "—",
+      "sessions": [
+        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Trote contínuo", "km": 5, "pace_target": "7:30-8:00/km", "hr_target": "145-165", "date": "2026-05-19" },
+        { "day": "Thursday", "type": "Fartlek", "hr_zone": "Z2-Z5", "detail": "1 km Z2 + 8×(1min Z5/2min Z2) + 1 km Z2", "km": 5, "pace_target": "picos 5:30-5:50/km", "hr_target": "picos 180-187", "date": "2026-05-21" },
+        { "day": "Sunday", "type": "Long", "hr_zone": "Z2", "detail": "Foco no tempo de pé", "km": 7, "pace_target": "7:30-8:00/km", "hr_target": "145-165", "date": "2026-05-24" }
+      ]
+    },
+    { "week": 4, "phase": "Base", "phase_num": 1, "title": "Deload 1", "total_km": 13, "focus": "Recuperação.", "date_start": "2026-05-25", "date_end": "2026-05-31", "strength": "—",
+      "sessions": [
+        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Rodagem leve", "km": 4, "pace_target": "7:30-8:00/km", "hr_target": "145-165", "date": "2026-05-26" },
+        { "day": "Thursday", "type": "EasyStrides", "hr_zone": "Z2", "detail": "3 km Z2 + 4×80m passada forte", "km": 4, "pace_target": "7:30/km", "hr_target": "145-165", "date": "2026-05-28" },
+        { "day": "Sunday", "type": "Long", "hr_zone": "Z2", "detail": "5 km Z2", "km": 5, "pace_target": "7:30/km", "hr_target": "145-165", "date": "2026-05-31" }
+      ]
+    },
+    { "week": 5, "phase": "Base", "phase_num": 1, "title": "Construção", "total_km": 18, "focus": "Primeiro contato com tiros longos.", "date_start": "2026-06-01", "date_end": "2026-06-07", "strength": "—",
+      "sessions": [
+        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Trote contínuo", "km": 5, "pace_target": "7:30/km", "hr_target": "145-165", "date": "2026-06-02" },
+        { "day": "Thursday", "type": "Tiros", "hr_zone": "Z4", "detail": "1 km Z2 + 4×1km Z4 c/2min cam + 1 km Z2", "km": 5, "pace_target": "6:30-6:50/km", "hr_target": "170-180", "date": "2026-06-04" },
+        { "day": "Sunday", "type": "Long", "hr_zone": "Z2", "detail": "Coma leve antes", "km": 8, "pace_target": "7:30/km", "hr_target": "145-165", "date": "2026-06-07" }
+      ]
+    },
+    { "week": 6, "phase": "Base", "phase_num": 1, "title": "Volume médio", "total_km": 20, "focus": "Primeiro longão acima de 8 km.", "date_start": "2026-06-08", "date_end": "2026-06-14", "strength": "—",
+      "sessions": [
+        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Rodagem leve", "km": 5, "pace_target": "7:30/km", "hr_target": "145-165", "date": "2026-06-09" },
+        { "day": "Thursday", "type": "Tempo", "hr_zone": "Z4", "detail": "1 km Z2 + 3×8min Z4 c/2min cam + 1 km Z2", "km": 6, "pace_target": "6:30-6:50/km", "hr_target": "170-180", "date": "2026-06-11" },
+        { "day": "Sunday", "type": "Long", "hr_zone": "Z2", "detail": "Conversacional", "km": 9, "pace_target": "7:30/km", "hr_target": "145-165", "date": "2026-06-14" }
+      ]
+    },
+    { "week": 7, "phase": "Base", "phase_num": 1, "title": "Pico fase 1", "total_km": 22, "focus": "Completar 10 km sem competir.", "date_start": "2026-06-15", "date_end": "2026-06-21", "strength": "—",
+      "sessions": [
+        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Trote contínuo", "km": 5, "pace_target": "7:30/km", "hr_target": "145-165", "date": "2026-06-16" },
+        { "day": "Thursday", "type": "Tiros", "hr_zone": "Z4", "detail": "1 km Z2 + 5×1km Z4 c/90s cam + 1 km Z2", "km": 7, "pace_target": "6:30-6:50/km", "hr_target": "170-180", "date": "2026-06-18" },
+        { "day": "Sunday", "type": "Long", "hr_zone": "Z2", "detail": "Primeira corrida de 10 km!", "km": 10, "pace_target": "7:30/km", "hr_target": "145-165", "date": "2026-06-21" }
+      ]
+    },
+    { "week": 8, "phase": "Base", "phase_num": 1, "title": "Deload 2", "total_km": 17, "focus": "Absorver o pico.", "date_start": "2026-06-22", "date_end": "2026-06-28", "strength": "—",
+      "sessions": [
+        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Rodagem bem leve", "km": 4, "pace_target": "7:30-8:00/km", "hr_target": "145-165", "date": "2026-06-23" },
+        { "day": "Thursday", "type": "Strides", "hr_zone": "Z2", "detail": "4 km Z2 + 6×100m strides", "km": 6, "pace_target": "7:30/km", "hr_target": "145-165", "date": "2026-06-25" },
+        { "day": "Sunday", "type": "Long", "hr_zone": "Z2", "detail": "Recuperação ativa", "km": 7, "pace_target": "7:30-8:00/km", "hr_target": "145-165", "date": "2026-06-28" }
+      ]
+    },
+    { "week": 9, "phase": "Base", "phase_num": 1, "title": "Avaliação", "total_km": 20, "focus": "Primeiro teste de 5 km.", "date_start": "2026-06-29", "date_end": "2026-07-05", "strength": "Início do programa de força (opcional nesta semana)",
+      "sessions": [
+        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Trote contínuo", "km": 5, "pace_target": "7:15-7:30/km", "hr_target": "145-165", "date": "2026-06-30" },
+        { "day": "Thursday", "type": "EasyStrides", "hr_zone": "Z2", "detail": "4 km Z2 + 4×100m strides", "km": 5, "pace_target": "7:15-7:30/km", "hr_target": "145-165", "date": "2026-07-02" },
+        { "day": "Sunday", "type": "Test5K", "hr_zone": "Z4-Z5", "detail": "🎯 Aquec 1 km + 5 km melhor ritmo + 1 km desaquec", "km": 10, "pace_target": "melhor ritmo sustentável", "hr_target": "170-187", "date": "2026-07-05" }
+      ]
+    },
+    { "week": 10, "phase": "Base", "phase_num": 1, "title": "Encerrando fase 1", "total_km": 24, "focus": "Fim da fase 1. A partir daqui: 3 corridas fixas + 2 dias de força.", "date_start": "2026-07-06", "date_end": "2026-07-12", "strength": "2x/semana (Segunda: Treino A força+core; Sexta: Treino B quadril+estabilidade)",
+      "sessions": [
+        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Recuperação do teste", "km": 6, "pace_target": "7:15-7:30/km", "hr_target": "145-165", "date": "2026-07-07" },
+        { "day": "Thursday", "type": "Tempo", "hr_zone": "Z4", "detail": "1 km Z2 + 2×10min Z4 c/3min cam + 1 km Z2", "km": 7, "pace_target": "6:30-6:50/km", "hr_target": "170-180", "date": "2026-07-09" },
+        { "day": "Sunday", "type": "Long", "hr_zone": "Z2-Z4", "detail": "Confortável; último km em ritmo de prova", "km": 11, "pace_target": "7:15-7:30/km Z2, último km 6:00/km", "hr_target": "145-165, último km 170-178", "date": "2026-07-12" }
+      ]
+    },
+    { "week": 11, "phase": "Desenvolvimento", "phase_num": 2, "title": "Desenvolvimento 1", "total_km": 23, "focus": "Manter qualidade com 3 corridas + força.", "date_start": "2026-07-13", "date_end": "2026-07-19", "strength": "2x/semana (Segunda: Treino A força+core; Sexta: Treino B quadril+estabilidade)",
+      "sessions": [
+        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Trote leve", "km": 6, "pace_target": "7:15-7:30/km", "hr_target": "145-165", "date": "2026-07-14" },
+        { "day": "Thursday", "type": "Tempo", "hr_zone": "Z4", "detail": "1 km Z2 + 4×1km Z4 c/90s cam + 1 km Z2", "km": 6, "pace_target": "6:30-6:50/km", "hr_target": "170-180", "date": "2026-07-16" },
+        { "day": "Sunday", "type": "Long", "hr_zone": "Z2", "detail": "Confortável", "km": 11, "pace_target": "7:15-7:30/km", "hr_target": "145-165", "date": "2026-07-19" }
+      ]
+    },
+    { "week": 12, "phase": "Desenvolvimento", "phase_num": 2, "title": "Deload", "total_km": 19, "focus": "Semana leve. Absorver o trabalho.", "date_start": "2026-07-20", "date_end": "2026-07-26", "strength": "2x/semana (Segunda: Treino A força+core; Sexta: Treino B quadril+estabilidade)",
+      "sessions": [
+        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Trote leve", "km": 5, "pace_target": "7:15-7:30/km", "hr_target": "145-165", "date": "2026-07-21" },
+        { "day": "Thursday", "type": "Strides", "hr_zone": "Z2", "detail": "4 km Z2 + 6×100m strides", "km": 5, "pace_target": "7:15-7:30/km", "hr_target": "145-165", "date": "2026-07-23" },
+        { "day": "Sunday", "type": "Long", "hr_zone": "Z2", "detail": "Bem leve", "km": 9, "pace_target": "7:15-7:30/km", "hr_target": "145-165", "date": "2026-07-26" }
+      ]
+    },
+    { "week": 13, "phase": "Desenvolvimento", "phase_num": 2, "title": "Construção", "total_km": 24, "focus": "Retoma o volume. NÃO acelere o easy.", "date_start": "2026-07-27", "date_end": "2026-08-02", "strength": "2x/semana (Segunda: Treino A força+core; Sexta: Treino B quadril+estabilidade)",
+      "sessions": [
+        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Trote leve", "km": 6, "pace_target": "7:15/km", "hr_target": "145-165", "date": "2026-07-28" },
+        { "day": "Thursday", "type": "Tiros", "hr_zone": "Z4", "detail": "1 km Z2 + 4×1km Z4 c/90s cam + 1 km Z2", "km": 7, "pace_target": "6:30-6:50/km", "hr_target": "170-180", "date": "2026-07-30" },
+        { "day": "Sunday", "type": "Long", "hr_zone": "Z2", "detail": "Confortável", "km": 11, "pace_target": "7:15/km", "hr_target": "145-165", "date": "2026-08-02" }
+      ]
+    },
+    { "week": 14, "phase": "Desenvolvimento", "phase_num": 2, "title": "Volume", "total_km": 25, "focus": "Maior longão da fase até aqui.", "date_start": "2026-08-03", "date_end": "2026-08-09", "strength": "2x/semana (Segunda: Treino A força+core; Sexta: Treino B quadril+estabilidade)",
+      "sessions": [
+        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Trote leve", "km": 6, "pace_target": "7:15/km", "hr_target": "145-165", "date": "2026-08-04" },
+        { "day": "Thursday", "type": "Tempo", "hr_zone": "Z4", "detail": "1 km Z2 + 3×8min Z4 c/2min cam + 1 km Z2", "km": 7, "pace_target": "6:30-6:50/km", "hr_target": "170-180", "date": "2026-08-06" },
+        { "day": "Sunday", "type": "Long", "hr_zone": "Z2", "detail": "Bem conversacional; hidrate", "km": 12, "pace_target": "7:15/km", "hr_target": "145-165", "date": "2026-08-09" }
+      ]
+    },
+    { "week": 15, "phase": "Desenvolvimento", "phase_num": 2, "title": "Qualidade robusta", "total_km": 25, "focus": "Treino de qualidade mais forte.", "date_start": "2026-08-10", "date_end": "2026-08-16", "strength": "2x/semana (Segunda: Treino A força+core; Sexta: Treino B quadril+estabilidade)",
+      "sessions": [
+        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Trote leve", "km": 6, "pace_target": "7:15/km", "hr_target": "145-165", "date": "2026-08-11" },
+        { "day": "Thursday", "type": "Tiros", "hr_zone": "Z4", "detail": "1 km Z2 + 5×1km Z4 c/90s cam + 1 km Z2", "km": 7, "pace_target": "6:30-6:50/km", "hr_target": "170-180", "date": "2026-08-13" },
+        { "day": "Sunday", "type": "Long", "hr_zone": "Z2", "detail": "Hidrate-se durante", "km": 12, "pace_target": "7:15/km", "hr_target": "145-165", "date": "2026-08-16" }
+      ]
+    },
+    { "week": 16, "phase": "Desenvolvimento", "phase_num": 2, "title": "Deload", "total_km": 19, "focus": "Recuperação importante.", "date_start": "2026-08-17", "date_end": "2026-08-23", "strength": "2x/semana (Segunda: Treino A força+core; Sexta: Treino B quadril+estabilidade)",
+      "sessions": [
+        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Trote leve", "km": 5, "pace_target": "7:15-7:30/km", "hr_target": "145-165", "date": "2026-08-18" },
+        { "day": "Thursday", "type": "EasyStrides", "hr_zone": "Z2", "detail": "4 km Z2 + 6×100m strides", "km": 5, "pace_target": "7:15-7:30/km", "hr_target": "145-165", "date": "2026-08-20" },
+        { "day": "Sunday", "type": "Long", "hr_zone": "Z2", "detail": "Recuperação ativa", "km": 9, "pace_target": "7:15-7:30/km", "hr_target": "145-165", "date": "2026-08-23" }
+      ]
+    },
+    { "week": 17, "phase": "Desenvolvimento", "phase_num": 2, "title": "Avaliação 2", "total_km": 21, "focus": "Segundo teste de 5 km. Atualiza paces e meta.", "date_start": "2026-08-24", "date_end": "2026-08-30", "strength": "2x/semana (Segunda: Treino A força+core; Sexta: Treino B quadril+estabilidade)",
+      "sessions": [
+        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Trote leve", "km": 6, "pace_target": "7:15/km", "hr_target": "145-165", "date": "2026-08-25" },
+        { "day": "Thursday", "type": "EasyStrides", "hr_zone": "Z2", "detail": "4 km Z2 + 4×100m strides — preparar teste", "km": 5, "pace_target": "7:15/km", "hr_target": "145-165", "date": "2026-08-27" },
+        { "day": "Sunday", "type": "Test5K", "hr_zone": "Z4-Z5", "detail": "🎯 Aquec 1 km + 5 km melhor ritmo + 1 km desaquec. Compare com semana 9.", "km": 10, "pace_target": "melhor ritmo sustentável", "hr_target": "170-187", "date": "2026-08-30" }
+      ]
+    },
+    { "week": 18, "phase": "Desenvolvimento", "phase_num": 2, "title": "Pico fase 2", "total_km": 26, "focus": "Encerra o desenvolvimento.", "date_start": "2026-08-31", "date_end": "2026-09-06", "strength": "2x/semana (Segunda: Treino A força+core; Sexta: Treino B quadril+estabilidade)",
+      "sessions": [
+        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Recuperação do teste", "km": 6, "pace_target": "7:15/km", "hr_target": "145-165", "date": "2026-09-01" },
+        { "day": "Thursday", "type": "Tempo", "hr_zone": "Z4", "detail": "1 km Z2 + 3×10min Z4 c/3min cam + 1 km Z2", "km": 8, "pace_target": "6:20-6:40/km", "hr_target": "170-180", "date": "2026-09-03" },
+        { "day": "Sunday", "type": "Long", "hr_zone": "Z2", "detail": "Use combustível: fruta + água", "km": 12, "pace_target": "7:15/km", "hr_target": "145-165", "date": "2026-09-06" }
+      ]
+    },
+    { "week": 19, "phase": "Específica", "phase_num": 3, "title": "Específico 1", "total_km": 27, "focus": "Ritmo de prova em volume.", "date_start": "2026-09-07", "date_end": "2026-09-13", "strength": "2x/semana (Segunda: Treino A força+core; Sexta: Treino B quadril+estabilidade)",
+      "sessions": [
+        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Trote leve", "km": 6, "pace_target": "7:00-7:15/km", "hr_target": "145-165", "date": "2026-09-08" },
+        { "day": "Thursday", "type": "RitmoProva", "hr_zone": "Z4", "detail": "1 km Z2 + 3×2km ritmo de prova c/2min cam + 1 km Z2", "km": 8, "pace_target": "6:00/km (Meta B)", "hr_target": "170-178", "date": "2026-09-10" },
+        { "day": "Sunday", "type": "Long", "hr_zone": "Z2-Z4", "detail": "Confortável; últimos 2 km em ritmo de prova", "km": 13, "pace_target": "7:15/km Z2, últimos 2 km 6:00/km", "hr_target": "145-165, últimos 2 km 170-178", "date": "2026-09-13" }
+      ]
+    },
+    { "week": 20, "phase": "Específica", "phase_num": 3, "title": "Deload", "total_km": 21, "focus": "Absorver. Próxima é o pico.", "date_start": "2026-09-14", "date_end": "2026-09-20", "strength": "2x/semana (Segunda: Treino A força+core; Sexta: Treino B quadril+estabilidade)",
+      "sessions": [
+        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Trote leve", "km": 5, "pace_target": "7:00-7:15/km", "hr_target": "145-165", "date": "2026-09-15" },
+        { "day": "Thursday", "type": "Tempo", "hr_zone": "Z4", "detail": "1 km Z2 + 4×1km ritmo de prova c/90s + 1 km Z2", "km": 6, "pace_target": "6:00/km", "hr_target": "170-178", "date": "2026-09-17" },
+        { "day": "Sunday", "type": "Long", "hr_zone": "Z2", "detail": "Confortável", "km": 10, "pace_target": "7:15/km", "hr_target": "145-165", "date": "2026-09-20" }
+      ]
+    },
+    { "week": 21, "phase": "Específica", "phase_num": 3, "title": "PICO de volume", "total_km": 29, "focus": "MAIOR semana do plano. Durma 8h+.", "date_start": "2026-09-21", "date_end": "2026-09-27", "strength": "2x/semana (Segunda: Treino A força+core; Sexta: Treino B quadril+estabilidade)",
+      "sessions": [
+        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Trote leve", "km": 7, "pace_target": "7:00-7:15/km", "hr_target": "145-165", "date": "2026-09-22" },
+        { "day": "Thursday", "type": "RitmoProva", "hr_zone": "Z4", "detail": "1 km Z2 + 3×2km ritmo de prova c/2min cam + 1 km Z2", "km": 9, "pace_target": "6:00/km", "hr_target": "170-178", "date": "2026-09-24" },
+        { "day": "Sunday", "type": "LongProgressivo", "hr_zone": "Z2-Z4", "detail": "9 km Z2 + 4 km ritmo de prova", "km": 13, "pace_target": "7:15/km Z2, últimos 4 km 6:00/km", "hr_target": "145-165, 170-178 na prova", "date": "2026-09-27" }
+      ]
+    },
+    { "week": 22, "phase": "Específica", "phase_num": 3, "title": "Simulação", "total_km": 25, "focus": "Simulação de meio de prova.", "date_start": "2026-09-28", "date_end": "2026-10-04", "strength": "2x/semana (Segunda: Treino A força+core; Sexta: Treino B quadril+estabilidade)",
+      "sessions": [
+        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Trote leve", "km": 6, "pace_target": "7:15/km", "hr_target": "145-165", "date": "2026-09-29" },
+        { "day": "Thursday", "type": "Simulacao", "hr_zone": "Z4", "detail": "1 km Z2 + 5 km em ritmo de prova + 1 km Z2", "km": 7, "pace_target": "6:00/km", "hr_target": "170-178", "date": "2026-10-01" },
+        { "day": "Sunday", "type": "Long", "hr_zone": "Z2-Z4", "detail": "Confortável; últimos 3 km em ritmo de prova", "km": 12, "pace_target": "7:15/km Z2, últimos 3 km 6:00/km", "hr_target": "145-165, 170-178", "date": "2026-10-04" }
+      ]
+    },
+    { "week": 23, "phase": "Polimento", "phase_num": 4, "title": "Início do taper", "total_km": 22, "focus": "Volume começa a cair. Resista a fazer mais.", "date_start": "2026-10-05", "date_end": "2026-10-11", "strength": "2x/semana (Segunda: Treino A força+core; Sexta: Treino B quadril+estabilidade)",
+      "sessions": [
+        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Trote leve", "km": 5, "pace_target": "7:15/km", "hr_target": "145-165", "date": "2026-10-06" },
+        { "day": "Thursday", "type": "TirosCurtos", "hr_zone": "Z4", "detail": "1 km Z2 + 5×1km ritmo de prova c/90s + 1 km Z2", "km": 7, "pace_target": "6:00/km", "hr_target": "170-178", "date": "2026-10-08" },
+        { "day": "Sunday", "type": "Long", "hr_zone": "Z2", "detail": "Confortável", "km": 10, "pace_target": "7:15-7:30/km", "hr_target": "145-165", "date": "2026-10-11" }
+      ]
+    },
+    { "week": 24, "phase": "Polimento", "phase_num": 4, "title": "Taper", "total_km": 19, "focus": "Frescor crescendo. Só mobilidade/core (sem força pesada).", "date_start": "2026-10-12", "date_end": "2026-10-18", "strength": "2x/semana leve (Segunda e Sexta): só mobilidade + core, sem carga pesada",
+      "sessions": [
+        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Trote leve, perna soltinha", "km": 5, "pace_target": "7:15/km", "hr_target": "145-165", "date": "2026-10-13" },
+        { "day": "Thursday", "type": "MiniTempo", "hr_zone": "Z4", "detail": "1 km Z2 + 3×1km ritmo de prova c/2min + 1 km Z2", "km": 6, "pace_target": "6:00/km", "hr_target": "170-178", "date": "2026-10-15" },
+        { "day": "Sunday", "type": "Long", "hr_zone": "Z2-Z4", "detail": "Confortável; 2 km finais em ritmo de prova", "km": 8, "pace_target": "7:15/km, últimos 2 km 6:00/km", "hr_target": "145-165, 170-178", "date": "2026-10-18" }
+      ]
+    },
+    { "week": 25, "phase": "Polimento", "phase_num": 4, "title": "Pré-prova", "total_km": 16, "focus": "Última semana de manutenção. Prova no próximo sábado!", "date_start": "2026-10-19", "date_end": "2026-10-25", "strength": "2x/semana leve (Segunda e Sexta): só mobilidade + core, sem carga pesada",
+      "sessions": [
+        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Trote leve", "km": 5, "pace_target": "7:15/km", "hr_target": "145-165", "date": "2026-10-20" },
+        { "day": "Thursday", "type": "MiniTempo", "hr_zone": "Z4", "detail": "1 km Z2 + 3×1km ritmo de prova c/2min + 1 km Z2", "km": 5, "pace_target": "6:00/km", "hr_target": "170-178", "date": "2026-10-22" },
+        { "day": "Sunday", "type": "Long", "hr_zone": "Z2", "detail": "Trote leve e curto, sem forçar", "km": 6, "pace_target": "7:15-7:30/km", "hr_target": "145-165", "date": "2026-10-25" }
+      ]
+    },
+    { "week": 26, "phase": "Prova", "phase_num": 4, "title": "SEMANA DA PROVA", "total_km": 13, "focus": "Descansar é treinar. PROVA SÁBADO 31/10! Nada de novo nesta semana.", "date_start": "2026-10-26", "date_end": "2026-10-31", "strength": "Semana da prova: apenas mobilidade leve, sem força",
+      "sessions": [
+        { "day": "Tuesday", "type": "Ativacao", "hr_zone": "Z2", "detail": "2 km Z2 + 4×100m strides", "km": 3, "pace_target": "7:15/km", "hr_target": "145-165", "date": "2026-10-27" },
+        { "day": "Thursday", "type": "PreProva", "hr_zone": "Z2", "detail": "1 km trote leve + 4×100m strides. Cheque equipamento.", "km": 2, "pace_target": "7:15/km", "hr_target": "145-165", "date": "2026-10-29" },
+        { "day": "Saturday", "type": "Race", "hr_zone": "Z4-Z5", "detail": "🏁 PROVA 10K. Aquec 5 min trote + 2 strides. km 1-3 @ 6:10/km FC 165-170, km 4-7 @ 6:00/km FC 170-178, km 8-10 @ 5:50/km FC 178-185.", "km": 10, "pace_target": "6:00/km (Meta B sub-1h00)", "hr_target": "165-185", "date": "2026-10-31" }
+      ]
+    }
+  ]
+}
