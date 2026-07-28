@@ -29,8 +29,14 @@
       "Qualidade (Z4/Z5) suspensa nas semanas 13 e 14. Volta gradual: fartlek leve Z3-Z4 na semana 15, tempo Z4 completo na semana 16.",
       "Regra das semanas 13-14: correr por FC, não por ritmo. Teto de 158 bpm no easy mesmo que o ritmo caia para 8:15/km — FC elevada é esperada após pausa + resfriado.",
       "Longão volta a crescer só a partir da semana 15 (10 km). Semanas 17-26 mantidas sem alteração.",
-      "Força: semanas 13-14 só Treino B (quadril/estabilidade) sem carga; pular exercícios de panturrilha/pé se houver dor."
+      "Força: semanas 13-14 só Treino B (quadril/estabilidade) sem carga; pular exercícios de panturrilha/pé se houver dor.",
+      "Semana 13 roda em Seg/Qui/Dom (não Ter/Qui/Dom): a retomada aconteceu na segunda 27/07. Terça 28/07 vira descanso — nada de correr dois dias seguidos logo após 13 dias parado. A partir da semana 14 volta o padrão Ter/Qui/Dom."
     ],
+    "automation_notes": {
+      "timezone": "O agente roda em UTC; o atleta está em Brasília (UTC-3). NUNCA use `date` puro para decidir o dia — depois das 21:00 BRT o UTC já virou o dia seguinte. Use `TZ=America/Sao_Paulo date '+%Y-%m-%d %A'`.",
+      "strava_dates": "Sempre casar sessões pelo campo `start_date_local` do Strava (já vem em BRT), nunca por `start_date` (UTC).",
+      "email_schedule": "Check-ins por email às terças, quintas e sábados, 19:00 BRT (= 22:00 UTC). Nesse horário UTC e BRT ainda são o mesmo dia, então a checagem de data é segura — mas só nesse horário."
+    },
     "return_to_run_rules": {
       "dor_no_pe": "Escala 0-10 durante a corrida. Até 3/10 e sem mancar: pode seguir. Acima de 3/10, mancando, ou dor que piora ao longo da corrida: pare no mesmo dia. Dor que ainda incomoda na manhã seguinte: corte 30% do próximo treino. Dor persistindo após 2 semanas de carga leve: procure avaliação profissional (fisio/ortopedista).",
       "resfriado": "Regra do pescoço: sintomas só acima do pescoço (nariz, garganta) e sem febre → treino leve liberado. Febre, tosse no peito, dor no corpo ou moleza → descanso total, sem exceção.",
@@ -171,7 +177,7 @@
     },
     { "week": 13, "phase": "Retomada", "phase_num": 2, "title": "Retomada pós-pausa", "total_km": 17, "focus": "Voltar a correr sem forçar, depois de 13 dias parado (pé + viagem) e ainda com resfriado. ZERO qualidade. Correr por FC, não por ritmo.", "date_start": "2026-07-27", "date_end": "2026-08-02", "strength": "1x/semana: só Treino B (quadril/estabilidade), sem carga. Pule panturrilha unilateral se o pé reclamar.",
       "sessions": [
-        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Trote de retomada. Feito em 27/07: 5,1 km @ 7:23/km, FC média 165 — ritmo bom, FC alta para o esforço (esperado). Nos próximos, segure mais.", "km": 5, "pace_target": "7:45-8:15/km", "hr_target": "145-158", "date": "2026-07-28" },
+        { "day": "Monday", "type": "Easy", "hr_zone": "Z2", "detail": "✅ FEITO (27/07): 5,09 km @ 7:23/km, FC média 165,6 / máx 180. Ritmo ok, mas FC média caiu em Z3 e a máx encostou na Z5 — alto demais para uma retomada. Esperado após 13 dias parado + resfriado, mas nos próximos treinos segure de verdade: se a FC subir de 158, caminhe.", "km": 5, "pace_target": "7:45-8:15/km", "hr_target": "145-158", "date": "2026-07-27" },
         { "day": "Thursday", "type": "Easy", "hr_zone": "Z1-Z2", "detail": "Trote bem leve, respiração totalmente confortável. Pare se a dor no pé passar de 3/10 ou se você começar a mancar.", "km": 5, "pace_target": "7:45-8:15/km", "hr_target": "145-158", "date": "2026-07-30" },
         { "day": "Sunday", "type": "Long", "hr_zone": "Z2", "detail": "Longão curto e conversacional. Sem progressão no final — termine achando que dava para fazer mais.", "km": 7, "pace_target": "7:45-8:15/km", "hr_target": "145-158", "date": "2026-08-02" }
       ]
