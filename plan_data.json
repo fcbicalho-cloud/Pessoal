@@ -4,9 +4,9 @@
     "age": 34,
     "email": "fcbicalho@gmail.com",
     "city": "Brasília",
-    "plan_version": "v5",
+    "plan_version": "v6",
     "elaborated": "2026-04-30",
-    "revised": "2026-07-03",
+    "revised": "2026-07-28",
     "plan_start": "2026-05-04",
     "race_date": "2026-10-31",
     "race_day": "Saturday",
@@ -22,7 +22,21 @@
       "Adicionado programa de força em casa com elástico, 2x/semana.",
       "Ritmos de easy atualizados para 7:15-7:45/km (evolução comprovada nos dados de mai-jun).",
       "Semanas 1-9 mantidas como histórico."
-    ]
+    ],
+    "changelog_v6": [
+      "Pausa de 13 dias (15-26/07): lesão no pé + viagem a trabalho. Retomada em 27/07 ainda com resfriado.",
+      "Semanas 13-16 reconstruídas como rampa de retomada: 17 → 20 → 22 → 21 km (antes 24 → 25 → 25 → 19).",
+      "Qualidade (Z4/Z5) suspensa nas semanas 13 e 14. Volta gradual: fartlek leve Z3-Z4 na semana 15, tempo Z4 completo na semana 16.",
+      "Regra das semanas 13-14: correr por FC, não por ritmo. Teto de 158 bpm no easy mesmo que o ritmo caia para 8:15/km — FC elevada é esperada após pausa + resfriado.",
+      "Longão volta a crescer só a partir da semana 15 (10 km). Semanas 17-26 mantidas sem alteração.",
+      "Força: semanas 13-14 só Treino B (quadril/estabilidade) sem carga; pular exercícios de panturrilha/pé se houver dor."
+    ],
+    "return_to_run_rules": {
+      "dor_no_pe": "Escala 0-10 durante a corrida. Até 3/10 e sem mancar: pode seguir. Acima de 3/10, mancando, ou dor que piora ao longo da corrida: pare no mesmo dia. Dor que ainda incomoda na manhã seguinte: corte 30% do próximo treino. Dor persistindo após 2 semanas de carga leve: procure avaliação profissional (fisio/ortopedista).",
+      "resfriado": "Regra do pescoço: sintomas só acima do pescoço (nariz, garganta) e sem febre → treino leve liberado. Febre, tosse no peito, dor no corpo ou moleza → descanso total, sem exceção.",
+      "fc_elevada": "Após pausa + infecção, a mesma FC entrega um ritmo mais lento (e o mesmo ritmo custa 5-10 bpm a mais). Isso é esperado e reverte em 2-3 semanas. Obedeça a FC e deixe o ritmo vir sozinho.",
+      "criterio_para_voltar_ao_plano_cheio": "Retomar a progressão original quando: pé sem dor por 7 dias seguidos de corrida E FC do easy voltar a 150-160 bpm no ritmo de 7:15-7:30/km."
+    }
   },
   "goals": {
     "meta_a": "Completar 10 km sem caminhar (qualquer ritmo)",
@@ -155,32 +169,32 @@
         { "day": "Sunday", "type": "Long", "hr_zone": "Z2", "detail": "Bem leve", "km": 9, "pace_target": "7:15-7:30/km", "hr_target": "145-165", "date": "2026-07-26" }
       ]
     },
-    { "week": 13, "phase": "Desenvolvimento", "phase_num": 2, "title": "Construção", "total_km": 24, "focus": "Retoma o volume. NÃO acelere o easy.", "date_start": "2026-07-27", "date_end": "2026-08-02", "strength": "2x/semana (Segunda: Treino A força+core; Sexta: Treino B quadril+estabilidade)",
+    { "week": 13, "phase": "Retomada", "phase_num": 2, "title": "Retomada pós-pausa", "total_km": 17, "focus": "Voltar a correr sem forçar, depois de 13 dias parado (pé + viagem) e ainda com resfriado. ZERO qualidade. Correr por FC, não por ritmo.", "date_start": "2026-07-27", "date_end": "2026-08-02", "strength": "1x/semana: só Treino B (quadril/estabilidade), sem carga. Pule panturrilha unilateral se o pé reclamar.",
       "sessions": [
-        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Trote leve", "km": 6, "pace_target": "7:15/km", "hr_target": "145-165", "date": "2026-07-28" },
-        { "day": "Thursday", "type": "Tiros", "hr_zone": "Z4", "detail": "1 km Z2 + 4×1km Z4 c/90s cam + 1 km Z2", "km": 7, "pace_target": "6:30-6:50/km", "hr_target": "170-180", "date": "2026-07-30" },
-        { "day": "Sunday", "type": "Long", "hr_zone": "Z2", "detail": "Confortável", "km": 11, "pace_target": "7:15/km", "hr_target": "145-165", "date": "2026-08-02" }
+        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Trote de retomada. Feito em 27/07: 5,1 km @ 7:23/km, FC média 165 — ritmo bom, FC alta para o esforço (esperado). Nos próximos, segure mais.", "km": 5, "pace_target": "7:45-8:15/km", "hr_target": "145-158", "date": "2026-07-28" },
+        { "day": "Thursday", "type": "Easy", "hr_zone": "Z1-Z2", "detail": "Trote bem leve, respiração totalmente confortável. Pare se a dor no pé passar de 3/10 ou se você começar a mancar.", "km": 5, "pace_target": "7:45-8:15/km", "hr_target": "145-158", "date": "2026-07-30" },
+        { "day": "Sunday", "type": "Long", "hr_zone": "Z2", "detail": "Longão curto e conversacional. Sem progressão no final — termine achando que dava para fazer mais.", "km": 7, "pace_target": "7:45-8:15/km", "hr_target": "145-158", "date": "2026-08-02" }
       ]
     },
-    { "week": 14, "phase": "Desenvolvimento", "phase_num": 2, "title": "Volume", "total_km": 25, "focus": "Maior longão da fase até aqui.", "date_start": "2026-08-03", "date_end": "2026-08-09", "strength": "2x/semana (Segunda: Treino A força+core; Sexta: Treino B quadril+estabilidade)",
+    { "week": 14, "phase": "Retomada", "phase_num": 2, "title": "Reconstrução de base", "total_km": 20, "focus": "Volume sobe ~15%. Ainda sem trabalho de limiar. Strides só se o pé estiver 100% quieto.", "date_start": "2026-08-03", "date_end": "2026-08-09", "strength": "2x/semana leve (Segunda: Treino B quadril+estabilidade; Sexta: Treino A sem carga extra)",
       "sessions": [
-        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Trote leve", "km": 6, "pace_target": "7:15/km", "hr_target": "145-165", "date": "2026-08-04" },
-        { "day": "Thursday", "type": "Tempo", "hr_zone": "Z4", "detail": "1 km Z2 + 3×8min Z4 c/2min cam + 1 km Z2", "km": 7, "pace_target": "6:30-6:50/km", "hr_target": "170-180", "date": "2026-08-06" },
-        { "day": "Sunday", "type": "Long", "hr_zone": "Z2", "detail": "Bem conversacional; hidrate", "km": 12, "pace_target": "7:15/km", "hr_target": "145-165", "date": "2026-08-09" }
+        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Trote leve", "km": 6, "pace_target": "7:30-8:00/km", "hr_target": "145-160", "date": "2026-08-04" },
+        { "day": "Thursday", "type": "EasyStrides", "hr_zone": "Z2", "detail": "5 km Z2 + 4×100m strides no final. Strides SÓ se o pé passou a semana sem dor — caso contrário, corte e faça 6 km Z2 puro.", "km": 6, "pace_target": "7:30-8:00/km", "hr_target": "145-160", "date": "2026-08-06" },
+        { "day": "Sunday", "type": "Long", "hr_zone": "Z2", "detail": "Conversacional do início ao fim. Hidrate.", "km": 8, "pace_target": "7:30-7:45/km", "hr_target": "145-160", "date": "2026-08-09" }
       ]
     },
-    { "week": 15, "phase": "Desenvolvimento", "phase_num": 2, "title": "Qualidade robusta", "total_km": 25, "focus": "Treino de qualidade mais forte.", "date_start": "2026-08-10", "date_end": "2026-08-16", "strength": "2x/semana (Segunda: Treino A força+core; Sexta: Treino B quadril+estabilidade)",
+    { "week": 15, "phase": "Desenvolvimento", "phase_num": 2, "title": "Volta da qualidade (leve)", "total_km": 22, "focus": "Primeiro estímulo forte pós-pausa, em formato de fartlek (mais gentil que tiros medidos). Longão volta aos 10 km.", "date_start": "2026-08-10", "date_end": "2026-08-16", "strength": "2x/semana (Segunda: Treino A força+core; Sexta: Treino B quadril+estabilidade)",
       "sessions": [
-        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Trote leve", "km": 6, "pace_target": "7:15/km", "hr_target": "145-165", "date": "2026-08-11" },
-        { "day": "Thursday", "type": "Tiros", "hr_zone": "Z4", "detail": "1 km Z2 + 5×1km Z4 c/90s cam + 1 km Z2", "km": 7, "pace_target": "6:30-6:50/km", "hr_target": "170-180", "date": "2026-08-13" },
-        { "day": "Sunday", "type": "Long", "hr_zone": "Z2", "detail": "Hidrate-se durante", "km": 12, "pace_target": "7:15/km", "hr_target": "145-165", "date": "2026-08-16" }
+        { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Trote leve", "km": 6, "pace_target": "7:15-7:45/km", "hr_target": "145-165", "date": "2026-08-11" },
+        { "day": "Thursday", "type": "Fartlek", "hr_zone": "Z3-Z4", "detail": "1 km Z2 + 5×(3min Z3-Z4 / 2min Z2) + 1 km Z2. Por sensação, sem cronometrar ritmo.", "km": 6, "pace_target": "blocos 6:45-7:00/km", "hr_target": "145-165 / blocos 165-175", "date": "2026-08-13" },
+        { "day": "Sunday", "type": "Long", "hr_zone": "Z2", "detail": "Confortável. Primeiro longão de dois dígitos desde a pausa.", "km": 10, "pace_target": "7:15-7:30/km", "hr_target": "145-165", "date": "2026-08-16" }
       ]
     },
-    { "week": 16, "phase": "Desenvolvimento", "phase_num": 2, "title": "Deload", "total_km": 19, "focus": "Recuperação importante.", "date_start": "2026-08-17", "date_end": "2026-08-23", "strength": "2x/semana (Segunda: Treino A força+core; Sexta: Treino B quadril+estabilidade)",
+    { "week": 16, "phase": "Desenvolvimento", "phase_num": 2, "title": "Reconexão ao plano", "total_km": 21, "focus": "Tempo Z4 completo de volta. Se esta semana correr bem, você está de novo na trilha original — semana 17 tem o teste de 5 km.", "date_start": "2026-08-17", "date_end": "2026-08-23", "strength": "2x/semana (Segunda: Treino A força+core; Sexta: Treino B quadril+estabilidade)",
       "sessions": [
         { "day": "Tuesday", "type": "Easy", "hr_zone": "Z2", "detail": "Trote leve", "km": 5, "pace_target": "7:15-7:30/km", "hr_target": "145-165", "date": "2026-08-18" },
-        { "day": "Thursday", "type": "EasyStrides", "hr_zone": "Z2", "detail": "4 km Z2 + 6×100m strides", "km": 5, "pace_target": "7:15-7:30/km", "hr_target": "145-165", "date": "2026-08-20" },
-        { "day": "Sunday", "type": "Long", "hr_zone": "Z2", "detail": "Recuperação ativa", "km": 9, "pace_target": "7:15-7:30/km", "hr_target": "145-165", "date": "2026-08-23" }
+        { "day": "Thursday", "type": "Tempo", "hr_zone": "Z4", "detail": "1 km Z2 + 3×6min Z4 c/2min cam + 1 km Z2", "km": 6, "pace_target": "6:30-6:50/km", "hr_target": "170-180", "date": "2026-08-20" },
+        { "day": "Sunday", "type": "Long", "hr_zone": "Z2", "detail": "Confortável; prepara o teste da semana que vem.", "km": 10, "pace_target": "7:15-7:30/km", "hr_target": "145-165", "date": "2026-08-23" }
       ]
     },
     { "week": 17, "phase": "Desenvolvimento", "phase_num": 2, "title": "Avaliação 2", "total_km": 21, "focus": "Segundo teste de 5 km. Atualiza paces e meta.", "date_start": "2026-08-24", "date_end": "2026-08-30", "strength": "2x/semana (Segunda: Treino A força+core; Sexta: Treino B quadril+estabilidade)",
